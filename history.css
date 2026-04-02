@@ -1,0 +1,109 @@
+section {
+  background-color: rgb(18, 18, 40);
+  color: silver;
+  width: 40%;
+  min-width: fit-content;
+  margin: auto;
+  border-radius: 30px;
+
+  min-height: 90vh;
+  max-height: fit-content;
+}
+
+/* ----------------------------NAV BAR SECTION --------------------------------------- */
+
+nav {
+  padding: 4rem 1rem 0.4rem 1rem;
+  background-color: rgb(39, 39, 60);
+  border-top-left-radius: 30px;
+  border-top-right-radius: 30px;
+  display: flex;
+  justify-content: space-between;
+}
+nav img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+
+nav div {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  align-items: center;
+}
+
+nav i {
+  font-size: 20px;
+  font-weight: lighter;
+  color: white;
+}
+
+.headline {
+  display: flex;
+  gap: 3rem;
+  padding: 1rem 2rem 0 1rem;
+}
+
+.headline h2 {
+  font-size: 15px;
+}
+
+.back {
+  color: white;
+  padding: 10px;
+  display: flex;
+  gap: 1rem;
+  gap: 9rem;
+  align-items: center;
+}
+
+.back a {
+  text-decoration: none;
+  color: white;
+}
+
+#hist-list {
+  padding: 0;
+  margin-top: 0;
+}
+
+.historyli {
+  display: flex;
+  gap: 2rem;
+
+  margin: 0;
+  height: fit;
+}
+
+.historyli p {
+  width: 110px;
+
+  display: flex;
+  justify-content: center;
+}
+
+.historyli p:nth-of-type(3) {
+  width: 90px;
+}
+.historyli p:nth-of-type(4) {
+  width: 170px;
+  font-size: 15px;
+}
+
+.green {
+  color: green;
+}
+
+.red {
+  color: red;
+}
+
+.noTransaction {
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 30px;
+  font-weight: bolder;
+}
